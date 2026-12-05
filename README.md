@@ -1,28 +1,41 @@
-# S2 Sanskrit Semester Study & Exam Prep Hub - PWA
+# 🕉️ S2 Sanskrit Semester Study & Exam Prep Hub (PWA & Web App)
 
-This package contains the complete, 100% offline-ready Progressive Web App (PWA) for your Sanskrit Semester 2 Study Hub.
-
-## How to Host on GitHub Pages (Free, 2 Minutes)
-
-1. Create a GitHub Repository:
-   - Go to GitHub and click New Repository.
-   - Name it sanskrit-study-hub (or any name you prefer) and set it to Public.
-
-2. Upload these Files:
-   - Unzip this download package.
-   - Drag and drop all files (index.html, manifest.json, sw.js, icon-192.png, icon-512.png) directly into your GitHub repository and click Commit changes.
-
-3. Enable GitHub Pages:
-   - In your repository, click Settings -> Pages (on the left menu).
-   - Under Branch, select main (or master) and click Save.
-   - Within 1 minute, GitHub will give you a live website link.
+An interactive, offline-capable Progressive Web App (PWA) and study hub for the **S2 Sanskrit Semester Curriculum**. Features interactive declension matrices, 5-Lakāra verb conjugation tools, Svara Sandhi equation solvers, Upasarga derivations, Visheṣaṇa-Visheṣya rules, 1-100 numbers, and full exam prep quiz modules.
 
 ---
 
-## How to Install on Mobile & Computer (Offline App)
+## 📁 Repository Structure
 
-- iPhone / iPad: Open your GitHub Pages link in Safari -> Tap the Share button -> Select "Add to Home Screen".
-- Android: Open your link in Chrome -> Tap the 3 dots -> Select "Install App" / "Add to Home Screen".
-- Windows / Mac: Open in Chrome or Edge -> Click the Install icon in the address bar.
+```
+.
+├── index.html               # Main interactive study hub (all 9 modules & drills)
+├── manifest.json            # PWA Web App manifest for desktop & mobile installation
+├── sw.js                    # Service Worker script for 100% offline access
+├── icon-192.png             # Mobile app icon (192x192)
+├── icon-512.png             # High-res app icon (512x512)
+├── README.md                # Deployment and installation guide
+└── sources/                 # Source curriculum catalog & media files
+    ├── sources_catalog.md   # Complete catalog of all 50 notebook source documents
+    └── WhatsApp_Image_*     # Image reference notes
+```
 
-Once installed, it operates as a standalone app on your home screen or desktop that works 100% offline without any internet connection!
+---
+
+## 🚀 How to Host on GitHub Pages
+
+1. Create a new public repository on [GitHub](https://github.com) named `sanskrit-study-hub`.
+2. Upload all files from this folder into the repository root (`main` branch).
+3. Go to **Settings → Pages**:
+   - Under **Build and deployment → Branch**, select **`main`** (or `master`) and folder **`/ (root)`**.
+   - Click **Save**.
+4. GitHub Pages will generate your live link at `https://<your-username>.github.io/sanskrit-study-hub/`.
+
+---
+
+## 📱 How to Install as an App (Works 100% Offline)
+
+- **iPhone / iPad (iOS)**: Open your GitHub Pages link in **Safari**, tap the **Share** button, and select **"Add to Home Screen"**.
+- **Android**: Open in **Google Chrome**, tap the 3-dots menu, and select **"Install App"** (or **"Add to Home Screen"**).
+- **Windows / Mac**: Open in **Chrome** or **Edge**, click the **Install icon** in the address bar.
+
+Once installed, the app launches in standalone mode without browser bars and works completely offline!

@@ -1,24 +1,22 @@
 {
+  "short_name": "Sanskrit Hub",
   "name": "S2 Sanskrit Semester Study & Exam Prep Hub",
-  "short_name": "SanskritHub",
-  "description": "Sanskrit S2 Grammar, Lakāras, Vibhaktis, Upasargas, and Svara Sandhi Offline Study Hub",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#1e293b",
-  "orientation": "any",
+  "description": "Complete interactive Sanskrit Semester Study & Exam Prep Hub featuring Lakaras, Upasargas, Ajanta Sabdas, Svara Sandhi, Vibhaktis, and drills.",
   "icons": [
     {
       "src": "icon-192.png",
-      "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "sizes": "192x192"
     },
     {
       "src": "icon-512.png",
-      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "sizes": "512x512"
     }
-  ]
+  ],
+  "start_url": "./index.html",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "any"
 }
